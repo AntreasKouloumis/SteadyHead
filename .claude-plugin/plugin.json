@@ -1,0 +1,22 @@
+{
+  "name": "steadyhead",
+  "version": "0.1.0",
+  "description": "Audits Unity XR scenes for comfort and interaction against Meta's Horizon OS design guidelines: locomotion options, vignettes, camera control, UI distance, target size and spacing, seated play and accessibility. Part of LudoGrade.",
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "homepage": "https://github.com/AntreasKouloumis/SteadyHead",
+  "repository": "https://github.com/AntreasKouloumis/SteadyHead",
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "xr",
+    "vr",
+    "quest",
+    "comfort",
+    "accessibility",
+    "locomotion",
+    "ludograde"
+  ]
+}

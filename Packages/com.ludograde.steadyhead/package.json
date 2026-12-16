@@ -1,0 +1,25 @@
+{
+  "name": "com.ludograde.steadyhead",
+  "version": "0.1.0",
+  "displayName": "SteadyHead",
+  "description": "XR comfort and interaction audit for Unity: scans the open scene for UI distance, target size and spacing, locomotion and comfort options, and camera rigs moved without the player, against Meta's Horizon OS design guidelines, and exports a report for the SteadyHead skill. Part of LudoGrade.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "xr",
+    "vr",
+    "quest",
+    "comfort",
+    "accessibility",
+    "locomotion",
+    "ludograde"
+  ],
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "documentationUrl": "https://github.com/AntreasKouloumis/SteadyHead",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  }
+}
