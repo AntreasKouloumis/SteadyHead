@@ -3,6 +3,7 @@
     "rootNamespace": "LudoGrade.SteadyHead.Editor.Tests",
     "references": [
         "LudoGrade.SteadyHead.Editor",
+        "LudoGrade.SteadyHead.Tests.Fixtures",
         "UnityEngine.UI",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
